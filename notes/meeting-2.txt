@@ -1,0 +1,21 @@
+Project: Digital Services Modernization
+Role: Backend Engineer
+Date: 2025-11-14
+
+Architecture Review Session
+
+We discussed service stability and reviewed how the rendering service handles template generation. A few timeouts were noted when generating output for larger templates. This might be due to inefficient retries or slow response from the document service.
+
+Steps: Troubleshoot Template Generation Latency
+- Reproduce the slow template scenario using a large sample payload
+- Check the backend logs for repeated retry attempts
+- Validate the connection configuration to the document rendering endpoint
+- Enable trace logging temporarily to inspect response times
+- Compare execution times with smaller payloads
+
+Questions
+Why do larger templates take longer to generate?
+They include more validation checks and more elements in the data structure, increasing processing time.
+
+How can we reduce latency?
+Consider caching static parts of templates and optimizing unnecessary lookups.

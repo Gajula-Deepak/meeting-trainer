@@ -1,0 +1,24 @@
+Project: Self-Service Portal Enhancements
+Role: Full-Stack Developer
+Date: 2025-11-17
+
+Weekly Planning Meeting
+
+We reviewed progress on the form enhancement features and identified areas requiring better automation. The team wants to streamline how content changes are propagated across different form variants.
+
+How To: Prepare a Form for Release Testing
+- Verify that the data source configuration is correct
+- Run form-level validation and resolve warnings
+- Attach the correct output template and check layout
+- Test with multiple sample submissions
+- Document any issues found for QA
+
+Discussion
+There was a suggestion to create reusable field groups to reduce manual work when updating related forms. This will be evaluated in the next sprint.
+
+FAQ
+What should be included in the release notes?
+List functional changes, updated components, resolved bugs, and known issues.
+
+How do we ensure consistency across form variants?
+Use reusable fragments and maintain synchronized data models across related forms.

@@ -1,0 +1,705 @@
+{
+  "form": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-17",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      },
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "data": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-17",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      },
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "model": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "schema": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "field": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "forms": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-17",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      },
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "open": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "fields": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "not": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "each": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "node": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "bindings": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "preview": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "verify": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "name": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-12",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  "project": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-17",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      },
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      },
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "digital": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-14",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      },
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "services": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-14",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      },
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "modernization": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-14",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      },
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "role": {
+    "firstSeen": "2025-11-12",
+    "lastSeen": "2025-11-17",
+    "count": 3,
+    "occurrences": [
+      {
+        "file": "meeting-1.txt",
+        "project": "Digital Services Modernization",
+        "role": "Forms Developer",
+        "date": "2025-11-12"
+      },
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      },
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "service": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-17",
+    "count": 2,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      },
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "template": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "templates": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "backend": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "rendering": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "generation": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "larger": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "slow": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "response": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "document": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "latency": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "times": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "more": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "engineer": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "date": {
+    "firstSeen": "2025-11-14",
+    "lastSeen": "2025-11-14",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-2.txt",
+        "project": "Digital Services Modernization",
+        "role": "Backend Engineer",
+        "date": "2025-11-14"
+      }
+    ]
+  },
+  "across": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "changes": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "variants": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "release": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "correct": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "issues": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "reusable": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "related": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "self": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "portal": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "enhancements": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "full": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "stack": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  "developer": {
+    "firstSeen": "2025-11-17",
+    "lastSeen": "2025-11-17",
+    "count": 1,
+    "occurrences": [
+      {
+        "file": "meeting-3.txt",
+        "project": "Self-Service Portal Enhancements",
+        "role": "Full-Stack Developer",
+        "date": "2025-11-17"
+      }
+    ]
+  }
+}

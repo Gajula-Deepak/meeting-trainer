@@ -1,0 +1,24 @@
+Project: Digital Services Modernization
+Role: Forms Developer
+Date: 2025-11-12
+
+Daily Standup Notes
+
+We reviewed open action items related to form migrations. A few issues were reported in the new form creation flow where some fields are not rendering correctly after binding to the data model.
+
+How To: Update a Data Model Mapping
+- Open the form in the authoring interface
+- Go to Data Source > Select the relevant schema
+- Expand the hierarchy and map each node to the form fields
+- Validate the bindings in Preview mode
+- Save the configuration
+
+Additional Discussion
+One of the forms is failing validation due to incorrect field constraints in the schema. We need to adjust the expected types and regenerate the updated data model.
+
+FAQ
+What should we check when a field does not bind properly?
+Verify that the field name matches the node name in the schema and confirm that the schema is included in the data model.
+
+What is the recommended way to verify a form's bindings?
+Use the form preview and inspect each field for correct data-path references.
